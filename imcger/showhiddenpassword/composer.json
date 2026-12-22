@@ -2,9 +2,9 @@
     "name": "imcger/showhiddenpassword",
     "type": "phpbb-extension",
     "description": "Displays a button in the password field that allows you to make the hidden password visible.",
-    "homepage": "",
-    "version": "1.0.0",
-    "time": "2023-11-24",
+    "homepage": "https://github.com/IMC-GER/phpBB-Show-Hidden-Password",
+    "version": "1.0.1",
+    "time": "2026-12-22",
     "keywords": [
         "phpbb",
         "extension",
@@ -20,7 +20,6 @@
     ],
     "require": {
         "php": "^7.1.3 || ^8.0.0",
-        "phpbb/phpbb": "^3.3.0",
         "composer/installers": "~1.0.0"
     },
     "extra": {

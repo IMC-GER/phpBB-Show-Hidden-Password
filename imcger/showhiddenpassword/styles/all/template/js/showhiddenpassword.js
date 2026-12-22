@@ -34,6 +34,21 @@ class imcgerPw {
 		} else if (document.getElementById('email')) {
 			// For password fields in the UCP
 			this.userNameField = document.getElementById('email');
+		} else if (document.getElementById('user_email')) {
+			// For password fields in the ACP User administration
+			this.userNameField = document.getElementById('user_email');
+		} else if (document.getElementById('forum_image')) {
+			// For password fields in the ACP Forum-Password
+			this.userNameField = document.getElementById('forum_image');
+		} else if (document.getElementById('jab_username')) {
+			// For password fields in the ACP Jabber settings
+			this.userNameField = document.getElementById('jab_username');
+		} else if (document.getElementById('ldap_user')) {
+			// For password fields in the ACP Authentication
+			this.userNameField = document.getElementById('ldap_user');
+		} else if (document.getElementById('ql-username')) {
+			// For password fields in the Ext QuickLogin
+			this.userNameField = document.getElementById('ql-username');
 		}
 
 		this.setWidth();

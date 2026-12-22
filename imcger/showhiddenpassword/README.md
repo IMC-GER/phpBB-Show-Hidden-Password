@@ -27,6 +27,9 @@ Go to "ACP" > "Customise" > "Manage extensions" and enable the "Show Hidden Pass
 
 ## Changelog
 
+### v1.0.1 (22-12-2026)
+- The password field resizing feature has been extended to several areas of the ACP.
+
 ### v1.0.0 (13-02-2024)
 - Validated for CDB
 
